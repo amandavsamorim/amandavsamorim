@@ -7,7 +7,7 @@ Desenvolvo interfaces modernas e bem estruturadas, unindo estética, funcionalid
 ---
 
 
-![Dino animado](dino.gif)
+![Dino animado](hello-gif.gif)
 
 ## 🛠️ Skills
 **Design:** Figma, Prototipação, Design System  
